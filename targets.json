@@ -1,0 +1,23 @@
+{
+  "targets": [
+    {
+      "name": "Local DNS resolver",
+      "type": "dns",
+      "host": "localhost",
+      "timeoutMs": 1500
+    },
+    {
+      "name": "Example HTTPS",
+      "type": "http",
+      "url": "https://example.com",
+      "timeoutMs": 3000
+    },
+    {
+      "name": "Cloudflare DNS (TCP 53)",
+      "type": "tcp",
+      "host": "1.1.1.1",
+      "port": 53,
+      "timeoutMs": 1500
+    }
+  ]
+}

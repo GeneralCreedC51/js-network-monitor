@@ -1,0 +1,26 @@
+{
+  "name": "js-network-monitor",
+  "version": "1.0.0",
+  "description": "Dependency-free Node.js network health monitor with TCP, DNS, and HTTP checks plus CLI and dashboard reporting.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "network",
+    "monitoring",
+    "nodejs",
+    "tcp",
+    "dns",
+    "http",
+    "devops"
+  ],
+  "author": "Cole Scott",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
